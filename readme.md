@@ -2,8 +2,6 @@
 
 Hi! Welcome to my repository. This is a digital logic project I made to calculate the Hamming Distance between two binary numbers using Verilog.
 
-I am building this as part of my journey learning about cyber security and hardware design.
-
 ## What is Hamming Distance?
 
 Hamming distance is basically just counting how many bits (0s and 1s) are different between two inputs of the exact same length.
